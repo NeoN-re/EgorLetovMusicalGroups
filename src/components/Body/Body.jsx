@@ -24,6 +24,36 @@ export const Body = () => {
                 <h2 className={styles.title}>Посев</h2>
                 <p className={styles.text}>«Посев» — первый рок-проект поэта и музыканта Егора Летова, явившийся предшественником группы «Гражданская оборона». Проект был создан в конце 1982 года Егором Летовым (голос, ударные, бас) и Андреем «Боссом» Бабенко</p>
             </div>
+            <div className={styles.card}>
+                <img src="http://avatars.mds.yandex.net/get-vthumb/936043/0a742921e71a310800157164decfc1f7/800x450" alt="cherny-lukich" className={styles.image}/>
+                <h2 className={styles.title}>Чёрный Лукич</h2>
+                <p className={styles.text}>«Чёрный Лукич» (с 2011 года — «Лукич») — советская и российская рок-группа. Бессменным лидером группы являлся Вадим (Дима) Кузьмин. Вначале коллектив назывался «Спинки мента», но позднее был переименован. Первые треки группы придумывались совместно с Егором Летовым, а записывались на его студии</p>
+            </div>
+            <div className={styles.card}>
+                <img src="https://i.ytimg.com/vi/v6R1wHzjnkA/maxresdefault.jpg" alt="yanka-dyagileva" className={styles.image}/>
+                <h2 className={styles.title}>Янка Дягилева</h2>
+                <p className={styles.text}>Яна Станиславовна Дягилева (4 сентября 1966, Новосибирск — 9 мая 1991) — советская поэтесса, рок-певица и автор-исполнитель. Участница панк-рок-групп «Гражданская оборона», «Великие Октябри» и др. Одна из представителей сибирского андеграунда конца 1980-х годов</p>
+            </div>
+            <div className={styles.card}>
+                <img src="https://i.ytimg.com/vi/q2B_QiVJIMU/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGFkgWShZMA8=&amp;rs=AOn4CLBixf66nOnO3e0cIigLLzj6hGlnWg" alt="spinki-menta" className={styles.image}/>
+                <h2 className={styles.title}>Спинки мента</h2>
+                <p className={styles.text}>Изначальное название группы "Чёрный Лукич". Первые альбомы писались и исполнялись совместно с Егором Летовым</p>
+            </div>
+            <div className={styles.card}>
+                <img src="https://i.ytimg.com/vi/pIq-oRy0BKM/hqdefault.jpg" alt="аnarchy" className={styles.image}/>
+                <h2 className={styles.title}>Анархия</h2>
+                <p className={styles.text}>«Анархия» — сибирская панк-группа, созданная Олегом Судаковым (Манагер) и Егором Летовым. Первый «самостоятельный» проект «Манагера» Судакова после его ухода из «Гражданской обороны». Проект просуществовал около года и выпустил один альбом — «Паралич»</p>
+            </div>
+            <div className={styles.card}>
+                <img src="https://avatars.mds.yandex.net/i?id=2a00000179fef8c0722c18980f4e3239a116-3975511-images-thumbs&n=13" alt="hristosy-na-paperti" className={styles.image}/>
+                <h2 className={styles.title}>Христосы на паперти</h2>
+                <p className={styles.text}>«Кузя УО и Христосы на паперти» — музыкальный арт-проект Константина «Кузи УО» Рябинова[1], воплощенный в форме экспериментальной музыки и индустриального авангарда. Перед роспуском группы, вместе с Летовым был записан финальный альбом «Движение вселенское сие»</p>
+            </div>
+            <div className={styles.card}>
+                <img src="https://upload.wikimedia.org/wikipedia/ru/thumb/a/af/DelayLuchsheNas._Bull_Terrier_Records_2022.jpg/250px-DelayLuchsheNas._Bull_Terrier_Records_2022.jpg?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" alt="vrag-naroda" className={styles.image}/>
+                <h2 className={styles.title}>Враг народа</h2>
+                <p className={styles.text}>«Делай С Нами, Делай Как Мы, Делай Лучше Нас» — первый и единственный сольный альбом музыкального проекта Егора Летова «Враг народа», выпущенный в 1988 году. Впоследствии песни из него перешли в альбом «Боевой стимул»</p>
+            </div>
         </div>
     </div>
     )
